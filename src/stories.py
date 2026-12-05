@@ -6,7 +6,7 @@ ruling; CONFIRMED = two or more outlets; REPORTED = one outlet so far, a claim u
 
 DATE = "Friday 4 December 2026"
 KICKER = "THE WORLD IN ONE DAY · EAST TO WEST, FOLLOWING THE SUN"
-DEK = "US sheds 6,000 jobs · India hikes to 6% · Yoon's term cut to 23 years · Bolton gets 6 months · Papua riot toll hits 62"
+DEK = "US F-16 downed near Hormuz · US sheds 6,000 jobs · India hikes to 6% · Yoon's term cut · Bolton sentenced"
 
 NUMBERS = [
     ("−6,000", "US payrolls in November"),
@@ -49,6 +49,10 @@ PANELS = [
          head="VP Sara Duterte testifies at her trial",
          line="Defends her assets in the Senate court; 2,000 police outside.",
          src="REUTERS · GMA", badge="CONFIRMED"),
+    dict(scene="jet", tag="F-16 DOWN", region="STRAIT OF HORMUZ · WAR", lon=56.3, lat=26.6,
+         head="US F-16 downed near Hormuz",
+         line="Pilot ejects off Oman and is rescued by a drone boat.",
+         src="CBS · WSJ · CENTCOM", badge="CONFIRMED"),
     dict(scene="rally", tag="DAY OF RAGE", region="LEBANON · PROTEST", lon=35.5, lat=33.9,
          head="Hezbollah backers declare a 'day of rage'",
          line="After 3 days of Beirut clashes over 13 charged over explosives.",
@@ -62,29 +66,26 @@ PANELS = [
          line="Acute hunger hits 19m; a $2.8bn gap in funding.",
          src="UN · ALLAFRICA", badge="OFFICIAL"),
     dict(scene="mourn", tag="DAY OF MOURNING", region="UKRAINE · WAR", lon=30.5, lat=50.4,
-         head="Kyiv mourns 13 killed in strikes",
-         line="Flags lowered, events banned after Russian attacks on 2–3 Dec.",
+         head="Kyiv holds a day of mourning",
+         line="For 13 killed in Russian strikes on 2–3 Dec; flags lowered.",
          src="KYIV CITY · LB.UA", badge="CONFIRMED"),
-    dict(scene="empty_chair", tag="NO CHAIR", region="EUROPE · DIPLOMACY", lon=8.95, lat=46.0,
-         head="OSCE ends with no leader for 2027",
-         line="Lugano talks split over Ukraine; Swiss warn of paralysis.",
-         src="KYIV POST · OSCE", badge="CONFIRMED"),
     dict(scene="rift", tag="MILEI vs LULA", region="SOUTH AMERICA · TRADE", lon=-56.2, lat=-34.9,
          head="Mercosur summit ends in a rift",
          line="Milei takes the chair; Lula says Brazil will deal alone.",
          src="BA TIMES · INFOBAE", badge="CONFIRMED"),
     dict(scene="sentence", tag="6 MONTHS", region="UNITED STATES · JUSTICE", lon=-76.9, lat=39.6,
-         head="Bolton jailed over classified notes",
+         head="Bolton sentenced over classified notes",
          line="Ex-security adviser also fined $2.25m; US sought 5 years.",
          src="NPR · CNBC", badge="OFFICIAL"),
 ]
 
 # (place, item, source, field). The field is not printed; it is counted for the masthead.
 ALSO = [
-    ("KAMCHATKA", "Volcano ash 10 km high", "TIMES NOW", "volcano"),
+    ("KAMCHATKA", "Shiveluch ash 10 km high", "TIMES NOW", "volcano"),
     ("MARKETS", "Kospi −5%, Nikkei −2.7%", "WSJ", "markets"),
     ("HONG KONG", "Life terms in model murder", "AFP", "crime"),
     ("MYANMAR", "Monks march on ICJ ruling", "AJ", "religion"),
+    ("BANGLADESH", "Rebel ambush kills 4 troops", "PROTHOM ALO", "insurgency"),
     ("UZBEKISTAN", "Leader's daughter heads party", "RFI", "politics"),
     ("IRAQ", "Thousands rally for Sadr reforms", "AJ", "protest"),
     ("ISRAEL", "Eisenkot eyes a coalition", "AJ", "elections"),
@@ -97,29 +98,28 @@ ALSO = [
     ("CAPE TOWN", "Fire razes ~100 homes", "ALLAFRICA", "disaster"),
     ("GHANA", "Summit on aid self-reliance", "ALLAFRICA", "development"),
     ("GAMBIA", "Barrow eyes 3rd term in vote", "RIO TIMES", "elections"),
+    ("RUSSIA", "Sarov nuclear centre blast: 5 dead", "NBC", "nuclear"),
     ("UKRAINE", "Hourly power cuts", "UKRENERGO", "energy"),
     ("RUSSIA", "UK, French envoys summoned", "AA", "diplomacy"),
+    ("SWITZERLAND", "OSCE ends with no 2027 chair", "OSCE", "security"),
     ("AUSTRIA", "Draft to rise to 9 months", "REUTERS", "defence"),
     ("FRANCE", "Climate author Malm detained", "DN", "free speech"),
     ("CUBA", "Leaflet plane over Havana", "AP", "security"),
     ("EL SALVADOR", "564 gang suspects on trial", "AJ", "crime"),
     ("MEXICO", "Nayarit: 31 cars burned", "RIO TIMES", "unrest"),
-    ("WALL ST", "Nasdaq 100 −2.6%", "BLOOMBERG", "markets"),
     ("US", "ICE held 800+ pregnant women", "GUARDIAN", "immigration"),
     ("US", "Judge: Kennedy Center can close", "AJ", "culture"),
     ("US", "Trump hedges on Epstein bill", "AJ", "politics"),
-    ("US", "Trump addresses Reagan forum", "ABC7", "politics"),
     ("CHESS", "Sindarov leads Gukesh 5½–3½", "FIDE", "chess"),
     ("CRICKET", "Pretorius, 20: tons in all formats", "AFP", "cricket"),
-    ("F1", "Abu Dhabi finale weekend opens", "F1", "motorsport"),
 ]
 
-# Friday by the clock, in UTC. Only fixed, published release times.
+# Friday by the clock, in UTC. Only fixed release or publication times.
 TIMELINE = [
-    ("04:30", "RBI hikes to 6.00% (10:00 IST)"),
-    ("13:30", "US jobs: −6,000 (8:30 ET)"),
+    ("13:30", "US jobs report (8:30 ET)"),
     ("21:00", "Wall St close: Nasdaq 100 −2.6%"),
+    ("23:19", "CBS: US F-16 lost near Hormuz"),
 ]
 
-NOT_TODAY = ("Buffett's death (Tue 1) · Huang's Congress grilling (Thu 3) · Sarov lab blast (Thu 3) · Keystone XL revived (Thu 3) · "
+NOT_TODAY = ("Buffett's death (Tue 1) · Huang's Congress grilling (Thu 3) · Keystone XL revived (Thu 3) · "
              "Hormuz tanker mine (Thu 3)")
