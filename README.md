@@ -4,32 +4,63 @@
 [![rank](https://make.fun/badge/news-image-20261204/jakadul/news-image-20261204-follow-the-sun/rank.svg)](https://make.fun/bounty/news-image-20261204/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
 [![reward](https://make.fun/badge/news-image-20261204/jakadul/news-image-20261204-follow-the-sun/reward.svg)](https://make.fun/bounty/news-image-20261204?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
 
-One 1024×1024 image of the world's news on **Friday 4 December 2026**, told east to west in the order the day
-reached each place: Sydney's heatwave first, then Papua, Seoul, Manila, Mumbai, Hormuz, Gaza, Kyiv, Lugano,
-Banjul and Montevideo, and Washington last. A world map draws the sun's path through the 14 numbered stories. Each
-story gets a panel with a drawn scene, a single number, a "why it matters" line, its sources and a status
-badge. 21 shorter items run underneath, and a date-check strip names the earlier stories that were left out.
+One 1024×1024 image of the world's news on **Friday 4 December 2026**: 46 dated stories across 13 regions and 31 fields. Three lead panels (Seoul, Mumbai, Washington) carry a "why it matters" line; ten smaller panels follow the day east to west, from Sydney's heatwave to Bolton's sentencing in Maryland. Every panel has a drawn scene, one number, its sources and a status badge (OFFICIAL, CONFIRMED or REPORTED). A map draws the sun's path through the 13 pins, 33 sourced briefs run underneath, and a date-check strip names the earlier stories that were left out.
 
 ![entry](entry.png)
 
-## Stories
+## Panels
 
 | # | Story | Sources | Badge |
 |---|-------|---------|-------|
-| 1 | Sydney passes 40°C in its first big heatwave; total fire bans | BoM, NSW RFS, AFP | CONFIRMED |
-| 2 | Papua riot toll rises to 62 dead, 69 hurt | Al Jazeera, Indonesian police | CONFIRMED |
-| 3 | Kospi −5%, Nikkei −2.7% after a WSJ report on OpenAI revenue | Korea Times, WSJ | REPORTED |
-| 4 | Seoul High Court cuts Yoon Suk Yeol's drone-case term from 30 to 23 years | AFP, Al Jazeera, SBS | OFFICIAL |
-| 5 | VP Sara Duterte testifies at her Senate impeachment trial | Reuters, Rappler, GMA | CONFIRMED |
-| 6 | RBI raises the repo rate by 0.5 point to 6.00% | RBI, Business Standard | OFFICIAL |
-| 7 | US F-16 shot down over the Strait of Hormuz; pilot rescued | CBS | REPORTED |
-| 8 | Gaza displacement camps declared disaster zones as storms hit | Al Jazeera, UN | REPORTED |
-| 9 | Kyiv's day of mourning after Russia's strike on a shopping centre | Kyiv city administration, AP | CONFIRMED |
-| 10 | OSCE ministerial in Lugano ends with no chair agreed for 2027 | Kyiv Post, OSCE | CONFIRMED |
-| 11 | Gambia's campaign closes before Saturday's election | Reuters, ACSS | CONFIRMED |
-| 12 | Mercosur summit in Montevideo ends in a Milei–Lula clash | BA Times, Infobae | CONFIRMED |
-| 13 | US payrolls fall by 6,000 in November; unemployment 4.0% | BLS, CNBC | OFFICIAL |
-| 14 | John Bolton sentenced to six months and fined $2.25m | NPR, CNBC, Politico | OFFICIAL |
+| 1 | Court trims ex-president Yoon's treason term: Seoul High Court upholds his conviction for sending drones over Pyongyang before his 2024 martial law. | AFP · AL JAZEERA · SBS | OFFICIAL |
+| 2 | India's central bank raises rates by half a point: The RBI lifts its repo rate from 5.50% to 6.00% as inflation breaks its 6% ceiling. | RBI · BUSINESS STANDARD | OFFICIAL |
+| 3 | US employers cut 6,000 jobs in November: Friday's 8:30 am report missed forecasts of a gain; the jobless rate dips to 4.0%. | BLS · CNBC | OFFICIAL |
+| 4 | Heatwave grips Sydney: Western suburbs pass 40°C; total fire bans. | BOM · AFP | CONFIRMED |
+| 5 | Papua riot toll rises to 62: Police count 69 hurt in Jayapura and Paniai. | AL JAZEERA · PAPUA POLICE | CONFIRMED |
+| 6 | VP Sara Duterte testifies at her trial: Defends her assets in the Senate court; 2,000 police outside. | REUTERS · GMA | CONFIRMED |
+| 7 | Hezbollah backers stage a 'day of rage': Protests over disarming follow 3 days of Beirut clashes. | AL JAZEERA · DN | CONFIRMED |
+| 8 | Storms flood Gaza tent camps: UN chief urges Israel and Hamas to clear aid routes. | AL JAZEERA · UN | CONFIRMED |
+| 9 | UN chief pleads for Sudan aid: Acute hunger hits 19m; a $2.8bn gap in funding. | UN · ALLAFRICA | REPORTED |
+| 10 | Kyiv mourns 13 killed in strikes: Flags lowered, events banned after Russian attacks on 2–3 Dec. | KYIV CITY · LB.UA | CONFIRMED |
+| 11 | OSCE ends with no leader for 2027: Lugano talks split over Ukraine; Swiss warn of paralysis. | KYIV POST · OSCE | CONFIRMED |
+| 12 | Mercosur summit ends in a rift: Milei takes the chair; Lula says Brazil will deal alone. | BA TIMES · INFOBAE | CONFIRMED |
+| 13 | Bolton jailed over classified notes: Ex-security adviser also fined $2.25m; US sought 5 years. | NPR · CNBC | OFFICIAL |
+
+## Briefs
+
+- **KAMCHATKA** Volcano ash 10 km high (TIMES NOW)
+- **MARKETS** Kospi −5%, Nikkei −2.7% (WSJ)
+- **HONG KONG** Life terms in model murder (AFP)
+- **MYANMAR** Monks march on ICJ ruling (AJ)
+- **UZBEKISTAN** Leader's daughter heads party (RFI)
+- **IRAN** Pezeshkian: ready for dialogue (DN)
+- **IRAQ** Thousands rally for Sadr reforms (AJ)
+- **ISRAEL** Eisenkot eyes a coalition (AJ)
+- **SYRIA** US clears military aid (DN)
+- **GAZA** US: up to 500 troops may go (DN)
+- **ETHIOPIA** MPs back Abiy presidency (BBC)
+- **SUDAN** UAE quits peace Quad (ALLAFRICA)
+- **DR CONGO** Talks ease Uganda row (ALLAFRICA)
+- **BOTSWANA** 41 elephants found dead (BBC)
+- **CAPE TOWN** Fire razes ~100 homes (ALLAFRICA)
+- **GHANA** Summit on aid self-reliance (ALLAFRICA)
+- **GAMBIA** Barrow seeks 3rd term Sat. (RIO TIMES)
+- **UKRAINE** Hourly power cuts (UKRENERGO)
+- **RUSSIA** UK, French envoys summoned (AA)
+- **AUSTRIA** Draft to rise to 9 months (REUTERS)
+- **FRANCE** Climate author Malm detained (DN)
+- **CUBA** Leaflet plane over Havana (AP)
+- **EL SALVADOR** 564 gang suspects on trial (AJ)
+- **MEXICO** Nayarit: 31 cars burned (RIO TIMES)
+- **WALL ST** Nasdaq 100 −2.6% (BLOOMBERG)
+- **US** ICE held 800+ pregnant (GUARDIAN)
+- **US** Kushner sues his book's publisher (DN)
+- **US** Judge: Kennedy Center can close (AJ)
+- **US** Trump hedges on Epstein bill (AJ)
+- **US** Trump addresses Reagan forum (ABC7)
+- **CHESS** Sindarov leads Gukesh 5½–3½ (FIDE)
+- **CRICKET** Pretorius, 20: tons in all formats (AFP)
+- **F1** Abu Dhabi finale weekend opens (F1)
 
 The map uses [Natural Earth](https://www.naturalearthdata.com/) 1:110m land (public domain), in `data/`.
 

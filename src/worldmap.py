@@ -52,13 +52,14 @@ def world_map(points, w, h):
         out.append('<polygon points="' + " ".join("%.1f,%.1f" % xy(lon, lat) for lon, lat in ring)
                    + '" fill="#f4efe2" fill-opacity=".93" stroke="#7d8a8f" stroke-width=".5"/>')
     exact = [xy(lon, lat) for _, lon, lat in points]
-    out.append('<polyline points="' + " ".join("%.1f,%.1f" % p for p in exact)
+    route = sorted(exact, key=lambda p: -p[0])  # the sun's path: east to west, whatever the panel order
+    out.append('<polyline points="' + " ".join("%.1f,%.1f" % p for p in route)
                + '" fill="none" stroke="#e0662c" stroke-width="2" stroke-dasharray="6 4" opacity=".9"/>')
     out.append(f'<circle cx="{w - 22}" cy="22" r="12" fill="#ffb52e"/>'
                f'<circle cx="{w - 22}" cy="22" r="17" fill="none" stroke="#ffb52e" stroke-width="2" stroke-dasharray="3 3"/>'
                '<circle cx="22" cy="22" r="11" fill="#f1eedc"/><circle cx="27" cy="18" r="9.5" fill="#26405f"/>')
-    out.append(f'<text x="{w * 0.6:.0f}" y="{h - 8}" text-anchor="middle" font-family="{FONT}" font-size="11" font-weight="800" '
-               f'letter-spacing="2.5" fill="#1d2b36">◀ THE DAY MOVES WEST WITH THE SUN ◀</text>')
+    out.append(f'<text x="{w * 0.6:.0f}" y="{h - 8}" text-anchor="middle" font-family="{FONT}" font-size="9.5" font-weight="800" '
+               f'letter-spacing="1.5" fill="#1d2b36">◀ THE DAY MOVES WEST ◀</text>')
     r = 8.5
     placed = _spread(exact, r, w, h)
     for (x0, y0), (x, y) in zip(exact, placed):
