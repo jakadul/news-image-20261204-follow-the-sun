@@ -17,7 +17,7 @@ with sync_playwright() as p:
     pg.goto(page_html.as_uri())
     pg.wait_for_timeout(300)
     pg.screenshot(path=str(out))
-    print("overflow:", pg.evaluate("""[...document.querySelectorAll('.p, .p p, .p h2, .why, .tag, .src, .also li, .check, .dek, .num span, .box')]
+    print("overflow:", pg.evaluate("""[...document.querySelectorAll('.p, .p p, .p h2, .why, .tag, .src, .also li, .check, .dek, .num span, .box, .tl')]
         .filter(el => el.scrollHeight > el.clientHeight + 1 || el.scrollWidth > el.clientWidth + 1)
         .map(el => el.className + ': ' + el.innerText.slice(0, 40))"""))
     bottom = pg.evaluate("document.querySelector('footer').getBoundingClientRect().bottom")
