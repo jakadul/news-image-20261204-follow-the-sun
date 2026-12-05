@@ -5,7 +5,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
-from stories import DATE, KICKER, DEK, NUMBERS, LEAD, PANELS, ALSO, NOT_TODAY  # noqa: E402
+from stories import DATE, KICKER, DEK, NUMBERS, LEAD, PANELS, ALSO, NOT_TODAY, TIMELINE  # noqa: E402
 from scenes import SCENES  # noqa: E402
 from worldmap import world_map  # noqa: E402
 
@@ -32,11 +32,12 @@ def page():
     first, second = PANELS[:5], PANELS[5:]
     return "".join([
         '<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="style.css"></head><body>',
-        f'<header><div class="kick"><span>{e(KICKER)}</span><span class="meta">{total} DATED STORIES · '
-        f'13 REGIONS · {len(fields)} FIELDS · EVERY STORY SOURCED</span></div>'
-        f'<h1>{e(DATE)}</h1><div class="dek">{e(DEK)}</div></header>',
+        f'<header><div class="kick"><span>{e(KICKER)}</span><span class="meta">EVERY STORY DATED FRI 4 DEC AND SOURCED</span></div>'
+        f'<div class="top"><h1>{e(DATE)}</h1><div class="stats"><div><b>{total}</b>STORIES</div>'
+        f'<div><b>13</b>REGIONS</div><div><b>{len(fields)}</b>FIELDS</div></div></div><div class="dek">{e(DEK)}</div></header>',
         '<div class="nums"><div class="lbl">FRIDAY<br>IN NUMBERS</div>'
         + "".join(f'<div class="num"><b>{e(v)}</b><span>{e(t)}</span></div>' for v, t in NUMBERS) + '</div>',
+        '<div class="tl"><b>FRIDAY BY THE CLOCK · UTC</b>' + "".join(f'<span><i>{e(h)}</i> {e(x)}</span>' for h, x in TIMELINE) + '</div>',
         '<div class="row lead">' + "".join(panel(i + 1, s, True) for i, s in enumerate(LEAD)) + '</div>',
         '<div class="row small">' + "".join(panel(i + 4, s, False) for i, s in enumerate(first)) + '</div>',
         '<div class="row small">' + "".join(panel(i + 9, s, False) for i, s in enumerate(second)) + '</div>',

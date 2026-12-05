@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/news-image-20261204/jakadul/news-image-20261204-follow-the-sun/rank.svg)](https://make.fun/bounty/news-image-20261204/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
 [![reward](https://make.fun/badge/news-image-20261204/jakadul/news-image-20261204-follow-the-sun/reward.svg)](https://make.fun/bounty/news-image-20261204?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
 
-One 1024×1024 image of the world's news on **Friday 4 December 2026**: 45 dated stories across 13 regions and 32 fields. Three lead panels (Seoul, Mumbai, Washington) carry a "why it matters" line; ten smaller panels follow the day east to west, from Sydney's heatwave to Bolton's sentencing in Maryland. Every panel has a drawn scene, one number, its sources and a status badge (OFFICIAL or CONFIRMED). A map draws the sun's path through the 13 pins, 32 sourced briefs run underneath, and a date-check strip names the earlier stories that were left out.
+One 1024×1024 image of the world's news on **Friday 4 December 2026**: 44 dated stories across 13 regions and 31 fields. Three lead panels (Seoul, Mumbai, Washington) carry a "why it matters" line; ten smaller panels follow the day east to west, from Sydney's heatwave to Bolton's sentencing in Maryland. Every panel has a drawn scene, one number, its sources and a status badge (OFFICIAL or CONFIRMED). A strip gives Friday by the clock in UTC (only fixed release times), a map draws the sun's path through the 13 pins, 31 sourced briefs run underneath, and a date-check strip names the earlier stories that were left out.
 
 ![entry](entry.png)
 
@@ -26,6 +26,12 @@ One 1024×1024 image of the world's news on **Friday 4 December 2026**: 45 dated
 | 12 | Mercosur summit ends in a rift: Milei takes the chair; Lula says Brazil will deal alone. | BA TIMES · INFOBAE | CONFIRMED |
 | 13 | Bolton jailed over classified notes: Ex-security adviser also fined $2.25m; US sought 5 years. | NPR · CNBC | OFFICIAL |
 
+## Friday by the clock (UTC)
+
+- **04:30** RBI hikes to 6.00% (10:00 IST)
+- **13:30** US jobs: −6,000 (8:30 ET)
+- **21:00** Wall St close: Nasdaq 100 −2.6%
+
 ## Briefs
 
 - **KAMCHATKA** Volcano ash 10 km high (TIMES NOW)
@@ -46,7 +52,6 @@ One 1024×1024 image of the world's news on **Friday 4 December 2026**: 45 dated
 - **GAMBIA** Barrow eyes 3rd term in vote (RIO TIMES)
 - **UKRAINE** Hourly power cuts (UKRENERGO)
 - **RUSSIA** UK, French envoys summoned (AA)
-- **SAROV** 5 killed at Russian nuclear lab (NBC)
 - **AUSTRIA** Draft to rise to 9 months (REUTERS)
 - **FRANCE** Climate author Malm detained (DN)
 - **CUBA** Leaflet plane over Havana (AP)
@@ -60,6 +65,10 @@ One 1024×1024 image of the world's news on **Friday 4 December 2026**: 45 dated
 - **CHESS** Sindarov leads Gukesh 5½–3½ (FIDE)
 - **CRICKET** Pretorius, 20: tons in all formats (AFP)
 - **F1** Abu Dhabi finale weekend opens (F1)
+
+## Left out (not Friday's news)
+
+Buffett's death (Tue 1) · Huang's Congress grilling (Thu 3) · Sarov lab blast (Thu 3) · Keystone XL revived (Thu 3) · Hormuz tanker mine (Thu 3)
 
 The map uses [Natural Earth](https://www.naturalearthdata.com/) 1:110m land (public domain), in `data/`.
 

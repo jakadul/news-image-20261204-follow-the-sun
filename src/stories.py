@@ -99,7 +99,6 @@ ALSO = [
     ("GAMBIA", "Barrow eyes 3rd term in vote", "RIO TIMES", "elections"),
     ("UKRAINE", "Hourly power cuts", "UKRENERGO", "energy"),
     ("RUSSIA", "UK, French envoys summoned", "AA", "diplomacy"),
-    ("SAROV", "5 killed at Russian nuclear lab", "NBC", "nuclear safety"),
     ("AUSTRIA", "Draft to rise to 9 months", "REUTERS", "defence"),
     ("FRANCE", "Climate author Malm detained", "DN", "free speech"),
     ("CUBA", "Leaflet plane over Havana", "AP", "security"),
@@ -115,5 +114,12 @@ ALSO = [
     ("F1", "Abu Dhabi finale weekend opens", "F1", "motorsport"),
 ]
 
-NOT_TODAY = ("Warren Buffett's death (Tue 1 Dec) · Jensen Huang's grilling in Congress (Thu 3) · Keystone XL revived (Thu 3) · "
+# Friday by the clock, in UTC. Only fixed, published release times.
+TIMELINE = [
+    ("04:30", "RBI hikes to 6.00% (10:00 IST)"),
+    ("13:30", "US jobs: −6,000 (8:30 ET)"),
+    ("21:00", "Wall St close: Nasdaq 100 −2.6%"),
+]
+
+NOT_TODAY = ("Buffett's death (Tue 1) · Huang's Congress grilling (Thu 3) · Sarov lab blast (Thu 3) · Keystone XL revived (Thu 3) · "
              "Hormuz tanker mine (Thu 3)")
