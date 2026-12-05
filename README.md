@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/news-image-20261204/jakadul/news-image-20261204-follow-the-sun/rank.svg)](https://make.fun/bounty/news-image-20261204/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
 [![reward](https://make.fun/badge/news-image-20261204/jakadul/news-image-20261204-follow-the-sun/reward.svg)](https://make.fun/bounty/news-image-20261204?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
 
-One 1024×1024 image of the world's news on **Friday 4 December 2026**: 46 dated stories across 13 regions and 31 fields. Three lead panels (Seoul, Mumbai, Washington) carry a "why it matters" line; ten smaller panels follow the day east to west, from Sydney's heatwave to Bolton's sentencing in Maryland. Every panel has a drawn scene, one number, its sources and a status badge (OFFICIAL, CONFIRMED or REPORTED). A map draws the sun's path through the 13 pins, 33 sourced briefs run underneath, and a date-check strip names the earlier stories that were left out.
+One 1024×1024 image of the world's news on **Friday 4 December 2026**: 45 dated stories across 13 regions and 32 fields. Three lead panels (Seoul, Mumbai, Washington) carry a "why it matters" line; ten smaller panels follow the day east to west, from Sydney's heatwave to Bolton's sentencing in Maryland. Every panel has a drawn scene, one number, its sources and a status badge (OFFICIAL or CONFIRMED). A map draws the sun's path through the 13 pins, 32 sourced briefs run underneath, and a date-check strip names the earlier stories that were left out.
 
 ![entry](entry.png)
 
@@ -16,11 +16,11 @@ One 1024×1024 image of the world's news on **Friday 4 December 2026**: 46 dated
 | 2 | India's central bank raises rates by half a point: The RBI lifts its repo rate from 5.50% to 6.00% as inflation breaks its 6% ceiling. | RBI · BUSINESS STANDARD | OFFICIAL |
 | 3 | US employers cut 6,000 jobs in November: Friday's 8:30 am report missed forecasts of a gain; the jobless rate dips to 4.0%. | BLS · CNBC | OFFICIAL |
 | 4 | Heatwave grips Sydney: Western suburbs pass 40°C; total fire bans. | BOM · AFP | CONFIRMED |
-| 5 | Papua riot toll rises to 62: Police count 69 hurt in Jayapura and Paniai. | AL JAZEERA · PAPUA POLICE | CONFIRMED |
+| 5 | Papua riot toll rises to 62: Police count 69 hurt in Jayapura and Paniai. | AL JAZEERA · POLICE | CONFIRMED |
 | 6 | VP Sara Duterte testifies at her trial: Defends her assets in the Senate court; 2,000 police outside. | REUTERS · GMA | CONFIRMED |
-| 7 | Hezbollah backers stage a 'day of rage': Protests over disarming follow 3 days of Beirut clashes. | AL JAZEERA · DN | CONFIRMED |
+| 7 | Hezbollah backers declare a 'day of rage': After 3 days of Beirut clashes over 13 charged over explosives. | AL JAZEERA · DN | CONFIRMED |
 | 8 | Storms flood Gaza tent camps: UN chief urges Israel and Hamas to clear aid routes. | AL JAZEERA · UN | CONFIRMED |
-| 9 | UN chief pleads for Sudan aid: Acute hunger hits 19m; a $2.8bn gap in funding. | UN · ALLAFRICA | REPORTED |
+| 9 | UN chief pleads for Sudan aid: Acute hunger hits 19m; a $2.8bn gap in funding. | UN · ALLAFRICA | OFFICIAL |
 | 10 | Kyiv mourns 13 killed in strikes: Flags lowered, events banned after Russian attacks on 2–3 Dec. | KYIV CITY · LB.UA | CONFIRMED |
 | 11 | OSCE ends with no leader for 2027: Lugano talks split over Ukraine; Swiss warn of paralysis. | KYIV POST · OSCE | CONFIRMED |
 | 12 | Mercosur summit ends in a rift: Milei takes the chair; Lula says Brazil will deal alone. | BA TIMES · INFOBAE | CONFIRMED |
@@ -33,28 +33,27 @@ One 1024×1024 image of the world's news on **Friday 4 December 2026**: 46 dated
 - **HONG KONG** Life terms in model murder (AFP)
 - **MYANMAR** Monks march on ICJ ruling (AJ)
 - **UZBEKISTAN** Leader's daughter heads party (RFI)
-- **IRAN** Pezeshkian: ready for dialogue (DN)
 - **IRAQ** Thousands rally for Sadr reforms (AJ)
 - **ISRAEL** Eisenkot eyes a coalition (AJ)
-- **SYRIA** US clears military aid (DN)
-- **GAZA** US: up to 500 troops may go (DN)
-- **ETHIOPIA** MPs back Abiy presidency (BBC)
+- **GAZA** US plans a 500-troop foreign force (DN)
+- **GAZA** Hospitals: 5–6 days of care left (DN)
+- **ETHIOPIA** MPs back Abiy presidency (ALLAFRICA)
 - **SUDAN** UAE quits peace Quad (ALLAFRICA)
 - **DR CONGO** Talks ease Uganda row (ALLAFRICA)
-- **BOTSWANA** 41 elephants found dead (BBC)
+- **BOTSWANA** 41 elephants found dead (ALLAFRICA)
 - **CAPE TOWN** Fire razes ~100 homes (ALLAFRICA)
 - **GHANA** Summit on aid self-reliance (ALLAFRICA)
-- **GAMBIA** Barrow seeks 3rd term Sat. (RIO TIMES)
+- **GAMBIA** Barrow eyes 3rd term in vote (RIO TIMES)
 - **UKRAINE** Hourly power cuts (UKRENERGO)
 - **RUSSIA** UK, French envoys summoned (AA)
+- **SAROV** 5 killed at Russian nuclear lab (NBC)
 - **AUSTRIA** Draft to rise to 9 months (REUTERS)
 - **FRANCE** Climate author Malm detained (DN)
 - **CUBA** Leaflet plane over Havana (AP)
 - **EL SALVADOR** 564 gang suspects on trial (AJ)
 - **MEXICO** Nayarit: 31 cars burned (RIO TIMES)
 - **WALL ST** Nasdaq 100 −2.6% (BLOOMBERG)
-- **US** ICE held 800+ pregnant (GUARDIAN)
-- **US** Kushner sues his book's publisher (DN)
+- **US** ICE held 800+ pregnant women (GUARDIAN)
 - **US** Judge: Kennedy Center can close (AJ)
 - **US** Trump hedges on Epstein bill (AJ)
 - **US** Trump addresses Reagan forum (ABC7)
