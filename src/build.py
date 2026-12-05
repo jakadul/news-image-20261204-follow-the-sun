@@ -10,7 +10,7 @@ from scenes import SCENES  # noqa: E402
 from worldmap import world_map  # noqa: E402
 
 e = html.escape
-MAP_W, MAP_H = 282, 138
+MAP_W, MAP_H = 236, 90
 
 
 def panel(n, s, lead):
@@ -32,20 +32,18 @@ def page():
     first, second = PANELS[:5], PANELS[5:]
     return "".join([
         '<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="style.css"></head><body>',
-        f'<header><div class="kick"><span>{e(KICKER)}</span><span class="meta">EVERY STORY DATED FRI 4 DEC AND SOURCED</span></div>'
-        f'<div class="top"><h1>{e(DATE)}</h1><div class="stats"><div><b>{total}</b>STORIES</div>'
-        f'<div><b>13</b>REGIONS</div><div><b>{len(fields)}</b>FIELDS</div></div></div><div class="dek">{e(DEK)}</div></header>',
+        f'<header><div class="hl"><div class="kick"><span>{e(KICKER)}</span></div>'
+        f'<h1>{e(DATE)}</h1><div class="meta">{total} DATED STORIES · 13 REGIONS · {len(fields)} FIELDS · EVERY STORY SOURCED</div>'
+        f'<div class="dek">{e(DEK)}</div></div>'
+        f'<div class="hmap">{world_map(pts, MAP_W, MAP_H)}<span>PINS 1–{len(stories)} · THE SUN\'S PATH, EAST TO WEST</span></div></header>',
         '<div class="nums"><div class="lbl">FRIDAY<br>IN NUMBERS</div>'
         + "".join(f'<div class="num"><b>{e(v)}</b><span>{e(t)}</span></div>' for v, t in NUMBERS) + '</div>',
         '<div class="tl"><b>FRIDAY BY THE CLOCK · UTC</b>' + "".join(f'<span><i>{e(h)}</i> {e(x)}</span>' for h, x in TIMELINE) + '</div>',
         '<div class="row lead">' + "".join(panel(i + 1, s, True) for i, s in enumerate(LEAD)) + '</div>',
         '<div class="row small">' + "".join(panel(i + 4, s, False) for i, s in enumerate(first)) + '</div>',
         '<div class="row small">' + "".join(panel(i + 9, s, False) for i, s in enumerate(second)) + '</div>',
-        f'<div class="bottom"><div class="box map"><h3>WHERE IT HAPPENED<span>PINS 1–{len(stories)}</span></h3>'
-        f'{world_map(pts, MAP_W, MAP_H)}<div class="note">The dashed line is the sun\'s path, east to west. Leads 1–3 and '
-        f'panels 4–13 each run in the order Friday reached them.</div></div>'
         f'<div class="box also"><h3>ALSO ON FRIDAY 4 DECEMBER<span>+{len(ALSO)} BRIEFS, EACH WITH ITS SOURCE</span></h3>'
-        f'<div class="cols">{col(ALSO[:third])}{col(ALSO[third:2*third])}{col(ALSO[2*third:])}</div></div></div>',
+        f'<div class="cols">{col(ALSO[:third])}{col(ALSO[third:2*third])}{col(ALSO[2*third:])}</div></div>',
         f'<div class="check"><b>DATE CHECK · NOT FRIDAY\'S NEWS, SO LEFT OUT:</b> {e(NOT_TODAY)}</div>',
         '<footer><span>All stories happened or were first reported on Friday 4 December 2026 (any time zone). '
         'Scenes are drawn, not photographs.</span><span><b class="o">OFFICIAL</b> the authority · '

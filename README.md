@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/news-image-20261204/jakadul/news-image-20261204-follow-the-sun/rank.svg)](https://make.fun/bounty/news-image-20261204/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
 [![reward](https://make.fun/badge/news-image-20261204/jakadul/news-image-20261204-follow-the-sun/reward.svg)](https://make.fun/bounty/news-image-20261204?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
 
-One 1024×1024 image of the world's news on **Friday 4 December 2026**: 44 dated stories across 13 regions and 31 fields. Three lead panels (Seoul, Mumbai, Washington) carry a "why it matters" line; ten smaller panels follow the day east to west, from Sydney's heatwave to Bolton's sentencing in Maryland. Every panel has a drawn scene, one number, its sources and a status badge (OFFICIAL or CONFIRMED). A strip gives Friday by the clock in UTC (only fixed release times), a map draws the sun's path through the 13 pins, 31 sourced briefs run underneath, and a date-check strip names the earlier stories that were left out.
+One 1024×1024 image of the world's news on **Friday 4 December 2026**: 44 dated stories across 13 regions and 31 fields. Three lead panels (Seoul, Mumbai, Washington) carry a "why it matters" line; ten smaller panels follow the day east to west, from Sydney's heatwave to Bolton's sentencing in Maryland. Every panel has a drawn scene, one number, its sources and a status badge (OFFICIAL or CONFIRMED). A strip gives Friday by the clock in UTC (only fixed release times), a map in the masthead draws the sun's path through the 13 pins, 31 sourced briefs run underneath, and a date-check strip names the earlier stories that were left out.
 
 ![entry](entry.png)
 
